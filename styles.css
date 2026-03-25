@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+}
+
+/* BACKGROUND IMAGE */
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:url('https://images.unsplash.com/photo-1599058917765-a780eda07a3e') no-repeat center/cover;
+}
+
+/* REMOVE DARK OVERLAY */
+.overlay{
+  display:none;
+}
+
+.content{
+  display:none;
+}
+
+/* MAIN CONTAINER (SOLID) */
+.container{
+  max-width:420px;
+  width:100%;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+  padding:25px;
+}
+
+/* FORM */
+.form{
+  display:flex;
+  flex-direction:column;
+}
+
+.form h2{
+  color:#000;
+  margin-bottom:20px;
+  text-align:center;
+}
+
+.form input{
+  margin-bottom:15px;
+  padding:12px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  outline:none;
+}
+
+/* BUTTON */
+.form button{
+  padding:12px;
+  border:none;
+  border-radius:6px;
+  background:#2ecc71;
+  color:#fff;
+  cursor:pointer;
+  font-weight:500;
+}
+
+/* TEXT */
+.form p{
+  color:#000;
+  text-align:center;
+  margin-top:10px;
+}
+
+/* SCORE LIST */
+#scoreList{
+  margin-top:15px;
+  list-style:none;
+  padding:0;
+}
+
+#scoreList li{
+  background:#f0f0f0;
+  color:#000;
+  padding:10px;
+  margin-bottom:8px;
+  border-radius:6px;
+  text-align:center;
+}
+
+/* DRAW TEXT */
+#drawResult, #matchResult{
+  margin-top:10px;
+  text-align:center;
+  font-weight:500;
+}
